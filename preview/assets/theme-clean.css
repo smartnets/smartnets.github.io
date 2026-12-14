@@ -1,0 +1,46 @@
+/* A · Clean: white, Yale blue, full-width sections separated by hairlines. */
+.site-header { border-bottom: 1px solid var(--border); background: rgba(255, 255, 255, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); }
+.site-footer { background: var(--accent); }
+
+.hero { padding: 88px 0 48px; }
+.hero-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.hero-copy { flex: 1 1 520px; min-width: 0; }
+.hero-title { margin-bottom: 24px; font-size: 64px; line-height: 1.04; letter-spacing: -0.03em; }
+.hero-art { flex: 1 1 340px; display: flex; justify-content: center; }
+
+.section--alt { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--surface-2); }
+.section--alt + .section--alt { border-top: 0; }
+.section--alt .pub-list { padding: 4px 28px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.section--cta { background: var(--tint); }
+.cta-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.cta-inner .lede { margin-top: 8px; color: #33415a; }
+.support-band { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; padding: 28px 32px; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.support-band .eyebrow { margin: 0; }
+.support-band .agency-row { flex: 1; }
+
+.page-head { padding: 72px 0 56px; border-bottom: 1px solid var(--border); background: var(--surface-2); }
+.page-head .lede { margin-top: 4px; }
+.panel + .panel { margin-top: 64px; }
+.split__main .panel + .panel { margin-top: 0; padding-top: 32px; border-top: 1px solid var(--border); }
+.side-block { padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); }
+.split__side .panel + .panel { margin-top: 0; }
+.pi-card { padding-bottom: 8px; }
+.people-group[data-group] { margin-top: 64px; }
+.year-head { background: #fff; }
+
+@media (max-width: 720px) {
+  .hero { padding: 48px 0 24px; }
+  .hero-title { font-size: 42px; }
+  .page-head { padding: 48px 0 40px; }
+  .section--alt .pub-list { padding: 4px 18px; }
+}
+.area-row:nth-child(even) { flex-direction: row-reverse; }
+.brand-dot { display: none; }
+
+/* campus photo behind the Join band */
+.section--cta { background: linear-gradient(90deg, rgba(0, 35, 75, .95) 0%, rgba(0, 53, 107, .86) 48%, rgba(0, 53, 107, .5) 100%), url(img/campus/cross-campus.jpg) center 45% / cover; color: #fff; padding: 88px 0; }
+.section--cta .section-title { color: #fff; }
+.cta-inner .lede { color: rgba(255, 255, 255, .85); }
+.section--cta .btn--primary { background: #fff; border-color: #fff; color: var(--accent); }
+.section--cta .btn--primary:hover { background: #dce8f8; border-color: #dce8f8; color: var(--accent); }
+.empty-filter + .people-group { margin-top: 64px; }
